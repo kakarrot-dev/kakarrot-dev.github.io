@@ -1,7 +1,7 @@
 ---
 title: "No. 40: 魔兽世界无限服，侏儒牧师的满级 PvP 专业清单"
 slug: "wow-forever-pvp-engineering"
-description: "侏儒戒律牧满级打战场，我选工程和裁缝。记下侏儒工程两件拾绑饰品的材料、能直接买的地精道具，以及做信念外衣和镀金凉鞋的时机。"
+description: "侏儒戒律牧的完美工程路线图。先侏儒后地精，按制作点数列出 PvP 道具，记清哪些找导师学，哪些要买图纸、做任务或打副本。草药学留着补红蓝药。"
 publishedAt: 2026-12-11
 updatedAt: 2026-12-28
 tags:
@@ -11,58 +11,101 @@ featured: false
 draft: false
 ---
 
-我的侏儒牧师练级时学双采，到了 60 级，打战场就换成**工程和裁缝**。工程先走侏儒分支，做出作战小鸡和死亡射线。裁缝那 8 块月布我不急着用，先看还差多久能换到军装胸甲，再决定要不要做信念外衣。[牧师天赋和双采路线](/writing/我的魔兽世界无限服备忘/)
+我的侏儒戒律牧练级时学[双采](/writing/我的魔兽世界无限服备忘/)，到 60 级把采矿换成工程，草药学留着。打战场常用的铁皮手雷、侏儒撒网器和地精火箭靴，拍卖行都能买。**转地精前，我只检查背包里有没有侏儒作战小鸡和侏儒死亡射线。** 这两件拾取绑定，漏做了，找人代工也补不回来。
 
-这份清单按 2026 年 12 月 11 日的国服“无限”整理。侏儒的种族特长能让工程装置的故障或反冲几率降低 20%，选地精分支也享受这项收益。旧世攻略里那 15 点额外工程技能，在这里已经取消了。[国服种族说明](https://wow.blizzard.cn/news/24304075/) · [侏儒种族特长数据](https://wuxianwow.com/race/7)
+这两个专业我跟着 Hydra（Hydramist）选。他在[戒律牧 PvP 攻略](https://mobalytics.gg/wow-forever/profile/hydramist/classes/hydra-s-disc-pvp-guide)里推荐了工程，第二个专业当时还没定。12 月 28 日我查了[欧服英雄榜](https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/randy-randleman/)，他的侏儒牧师 Randy Randleman 已经把工程学和草药学都练到了 300。
 
-## 先学侏儒工程，做两件拾绑饰品
+## 联盟牧师的完美工程路线图
 
-想带一组地精工兵炸药进战场，工程练到 **205**，去拍卖行买就行。侏儒作战小鸡和侏儒死亡射线都是拾取绑定，只能自己做。这就是我先选侏儒工程的原因。[两派工程的制造与使用条件](https://www.zockify.com/forever/professions/engineering/specializations/)
+我按[莱克的无限服完美工程路线](https://www.youtube.com/watch?v=SdAM6zrgLpI)先侏儒、后地精。这样能留下两派的四件拾绑饰品，以后还能自己做工兵炸药，给迫击炮装弹。
 
-从零学工程，先去铁炉堡工匠区找耶玛。工程到 **200**，找同区的宾斯匹德接“侏儒工程学”，再找**工匠大师欧沃斯巴克**（69.5，50.3）签“保密协议”、交“工作成果”。交任务要 **6 根秘银管、1 只精确瞄准镜、2 个高级假人**，可以直接买成品。[联盟专精任务](https://wowhandbook.com/zh/professions/engineering/specializations/)
+```mermaid
+flowchart TD
+    A["铁炉堡 · 学工程，选侏儒分支"] --> B["加基森 · 学大师级工程"]
+    B --> C["回铁炉堡 · 做齐侏儒饰品<br/>230 作战小鸡，240 死亡射线"]
+    C --> D["热砂港 · 重学工程后转地精"]
+    D --> E["加基森 · 补齐地精饰品<br/>230 炸弹箱，240 龙枪"]
+```
 
-去加基森开技能上限这趟也要算进去。找**巴兹克·布拉斯温**（52.3，27.7）学过大师级工程，技能才能超过 225。点数够了再回铁炉堡跟欧沃斯巴克学下面两件饰品。[工程训练师与坐标](https://wowhandbook.com/zh/professions/engineering/trainers/)
+**表里的“工程”是学习配方、自己制作需要的技能点。** 写着“角色等级”的才是人物等级。比如侏儒洗脑帽，工程 215 就能戴，自己做得等到 235。[配方点数](https://www.zockify.com/forever/professions/engineering/recipes/) · [成品使用条件](https://wowhandbook.com/zh/professions/engineering/specializations/)
 
-| 饰品和制造门槛 | 一件要备什么 | 拿到后怎么用 |
+## 铁炉堡，先找侏儒导师做两件拾绑饰品
+
+从零开始，我在铁炉堡工匠区找**耶玛**（67.7，43.9）学工程。往旁边走几步就是**宾斯匹德**（68.5，43.5），他教[铁皮手雷](https://azeroth.wiki/forever/professions/engineering/iron-grenade)和[重磅铁制炸弹](https://azeroth.wiki/forever/professions/engineering/big-iron-bomb)。
+
+角色 30 级、工程 200，就能找宾斯匹德接[侏儒工程学](https://wowhandbook.com/zh/professions/engineering/specializations/)，到**工匠大师欧沃斯巴克**（69.5，50.3）那里做完“工作成果”。下面的侏儒专精配方都由[欧沃斯巴克直接教](https://azeroth.wiki/forever/creatures/tinkmaster-overspark)，不用刷图纸。
+
+| 工程 | 道具 | 找谁学 | 在战场上怎么用 |
+| --- | --- | --- | --- |
+| 175 | [铁皮手雷](https://wuxianwow.com/item/4390) | 宾斯匹德 | 边退边扔，最多晕 3 秒，给自己争取一次快速治疗。 |
+| 190 | [重磅铁制炸弹](https://wuxianwow.com/item/4394) | 宾斯匹德 | 被几个人贴住时往脚下扔，半径 5 码。 |
+| 205 | 侏儒缩小射线 | 欧沃斯巴克 | 压低近战的攻击强度。 |
+| 210 | [侏儒撒网器](https://wuxianwow.com/item/10720) | 欧沃斯巴克 | 最多定身 10 秒，也可能把自己网住。 |
+| 225 | 侏儒火箭靴 | 欧沃斯巴克 | 追旗或赶增援，转地精后也能穿。 |
+| 230 | **[侏儒作战小鸡](https://wuxianwow.com/item/10725)** | 欧沃斯巴克 | **转前做 1 件**。我给队友抬血时，小鸡能帮打，最长 90 秒。 |
+| 235 | 侏儒洗脑帽 | 欧沃斯巴克 | 开打前试着控住对面一个人。 |
+| 240 | **[侏儒死亡射线](https://wuxianwow.com/item/10645)** | 欧沃斯巴克 | **转前做 1 件**。用自己的血量蓄力，等队友控住人再补爆发。 |
+
+**去学小鸡前得先开 300 上限。** 角色 35 级、工程 200 后，去塔纳利斯加基森找[巴兹克·布拉斯温](https://wowhandbook.com/zh/professions/engineering/trainers/)（52.3，27.7）学大师级工程。否则技能卡在 225，回铁炉堡也学不到小鸡。
+
+## 热砂港换分支，加基森学地精配方
+
+**遗忘工程会清空技能点和已学配方，做好的成品能留下。** 我会把稀有图纸留到换完再学。按[无限服专精切换说明](https://www.zockify.com/forever/professions/engineering/specializations/)，重学工程到 200 后，去塔纳利斯热砂港北边的小屋（65.3，18.5），读桌上的书选地精工程。外服有人遇到过读完仍是原分支的情况，先看一眼专业栏再继续。
+
+确认是地精工程后，回加基森找**尼克斯·斯普克斯宾**（52.5，27.3）。[他直接教下面这些配方](https://azeroth.wiki/forever/creatures/nixx-sprocketspring)。重学工程后也要重新开大师级，巴兹克就在旁边。
+
+| 工程 | 道具 | 做几件、怎么用 |
 | --- | --- | --- |
-| 侏儒作战小鸡，工程 230 | 秘银外壳 ×1、真银锭 ×6、秘银锭 ×6、秘银杆 ×2、黄金能量核心 ×1、翡翠 ×2 | 召出机械小鸡助战，最长 90 秒。 |
-| 侏儒死亡射线，工程 240 | 秘银管 ×2、不牢固的扳机 ×1、死灵精华 ×1、亡灵腐液 ×4、秘银杆 ×1 | 消耗自己的血量蓄力，留给有队友控制目标的时候。牧师正被集火时，先保命更划算。 |
+| 205 | [地精施工头盔](https://wuxianwow.com/recipe/6943) | 防火用的拾绑布甲头。想和火箭头盔各留一顶就做 **2 顶**，后者要用掉一顶。 |
+| 205 | [地精迫击炮](https://wuxianwow.com/item/10577) | 做 1 门，顺手学重装弹药。半径 5 码，晕 3 秒，守旗时用。 |
+| 205 | [地精工兵炸药](https://wuxianwow.com/item/10646) | 几个人挤在旗边时炸一圈，自己也掉 375～625 点血。 |
+| 225 | [地精火箭靴](https://azeroth.wiki/forever/professions/engineering/goblin-rocket-boots) | 加速贴近后接心灵尖啸。靴子可能炸毁，我会备一双。 |
+| 230 | **[地精炸弹箱](https://wuxianwow.com/item/10587)** | **拾绑，做 1 件**。炸弹冲向最近的敌人，造成 315～385 点火焰伤害。 |
+| 235 | [大炸弹](https://wuxianwow.com/item/10586) | 半径 10 码，适合炸开围在身边的近战。 |
+| 240 | **[地精龙枪](https://wuxianwow.com/item/10727)** | **拾绑，做 1 件**。朝前方扇形区域喷火 10 秒，适合堵门。 |
+| 245 | [地精火箭头盔](https://theforeverera.com/zh-cn/recipes/engineering/goblin-rocket-helmet/) | 235 能戴，245 才能做。冲过去控人，自己也会短暂昏迷。 |
 
-专精任务和这两件饰品合起来要 **8 根秘银管、3 根秘银杆**。管子可以自己做，6 根交任务，2 根留给死亡射线。杆子是锻造零件，出门前先找铁匠或去拍卖行买。[训练师配方门槛](https://azeroth.wiki/forever/creatures/tinkmaster-overspark) · [小鸡材料](https://theforeverera.com/zh-cn/recipes/engineering/gnomish-battle-chicken/) · [死亡射线材料](https://theforeverera.com/zh-cn/recipes/engineering/gnomish-death-ray/) · [秘银杆](https://wuxianwow.com/item/9060)
+地精火箭靴还有一张[诺莫瑞根机械师瑟玛普拉格掉的图纸](https://wuxianwow.com/item/7192)，标的是工程 130，仍要地精专精。我会直接找尼克斯学，省得专门跑一趟副本。
 
-## 进战场前，哪些道具直接买
+## 两派通用的 PvP 图纸去哪拿
 
-我留在侏儒分支，地精工兵炸药和迫击炮直接买。下表括号里写的是**使用成品**需要的工程点数。[工程分支物品表](https://www.wow-professions.com/forever/gnomish-vs-goblin-engineering) · [无限服 PvP 道具与使用条件](https://wowhandbook.com/zh/pvp/utility-items/)
+### 找商人买的图纸
 
-| 成品 | 谁能供货 | 我会留给哪一刻 |
+我会先跑拉文霍德庄园和永望镇。[侏儒隐形装置](https://wuxianwow.com/item/7742)和[冰反](https://wuxianwow.com/item/18652)的**图纸拾取绑定**，得用牧师本人去买。名字带“侏儒”的隐形装置和变鸡器，转地精后照样能学。
+
+| 工程 | 道具 | 图纸商人和位置 | 用处 |
+| --- | --- | --- | --- |
+| 200 | [侏儒隐形装置](https://www.wow-professions.com/forever/npc/zan-shivsproket) | 奥特兰克山脉，拉文霍德庄园地下室的萨恩·刀链（86.0，80.0） | 脱战后隐形 10 秒换位置。 |
+| 250 | [秘银机械幼龙](https://metabot.gg/zh_CN/wow-forever/items/schematic-mithril-mechanical-dragonling) | 辛特兰奎尔丹尼小屋，鲁普·火油（34.3，37.8），限量 | 召唤幼龙帮打 1 分钟。做奥金幼龙还要用掉 1 只。 |
+| 260 | [瑟银手榴弹](https://metabot.gg/zh_CN/wow-forever/items/schematic-thorium-grenade) | 铁炉堡工匠区，考格斯宾（67.8，42.5），限量 | 和铁皮手雷一样能打断开旗，伤害更高。 |
+| 260 | [超低温寒冰偏斜器](https://metabot.gg/zh_CN/wow-forever/items/schematic-gyrofreeze-ice-reflector) | 冬泉谷永望镇，希兹尔·菲兹波特（60.8，38.6），限量 | 对冰法开，反射冰霜法术 5 秒。 |
+| 300 | [侏儒变鸡器](https://www.wow-professions.com/forever/npc/fritz-fizzle) | 赤脊山三角路口，弗里茨·菲兹尔（10.4，74.2）。艾泽拉斯贸易局尊敬，360 商人青睐 | 60 级能用。把对手变成小鸡，冷却 5 分钟，可能反噬。 |
+
+### 做任务或打怪拿的图纸
+
+| 工程 | 道具 | 任务或掉落地点 | 用处 |
+| --- | --- | --- | --- |
+| 185 | [闪光雷](https://azeroth.wiki/forever/quests/flash-bomb-recipe) | 角色 30 级后找荒芜之地的里格弗兹（42.4，52.9），先做“潜水采珍珠”，再接“闪光弹的制法” | 战歌追旗时，趁带旗的德鲁伊还在野兽形态扔。 |
+| 290 | [高辐射烈焰反射器](https://wuxianwow.com/item/18657) | 黑石塔上层龙蛋房，索拉卡·火冠掉落 | 对火法开，反射火焰法术 5 秒。 |
+| 300 | [快速暗影反射器](https://metabot.gg/zh_CN/wow-forever/items/schematic-ultra-flash-shadow-reflector) | 斯坦索姆血色区，红衣审查者掉落 | 反射暗影法术 5 秒，我会等术士读恐惧再开。 |
+| 300 | [奥金机械幼龙](https://metabot.gg/zh_CN/wow-forever/items/schematic-arcanite-dragonling) | 冬泉谷麦索瑞尔，深蓝龙人法师掉落。拍卖行搜“结构图：奥金幼龙” | 单挑时补伤害，把自己的蓝留给盾和治疗。 |
+| 300 | [简易投掷法力炸弹](https://metabot.gg/zh_CN/wow-forever/items/schematic-ez-thro-mana-bomb) | 费伍德森林加德纳尔，打加德纳尔军团士兵 | 对面治疗扎堆时扔，烧掉 675～1125 点法力，附带 5 秒范围沉默。 |
+
+**法力炸弹还要用无政府主义者的工作台。** [工作台蓝图](https://metabot.gg/zh_CN/wow-forever/items/blueprint-anarchists-workbench)由斯坦索姆的艾兹拉·格里姆掉落，工程 300 能学。我会和暗反图纸放在同一趟副本里找。
+
+还有一件能把近战弹开的布甲腰带[简易投掷磁力位移器](https://wuxianwow.com/recipe/56794)，工程 300、同一张工作台制作，角色 55 级能穿。[结构图](https://wuxianwow.com/item/264239)的商人或掉落地点我还没核实，先不把它算进必跑的路线。
+
+手雷、工兵炸药和法力炸弹[共用 1 分钟冷却](https://wowhandbook.com/zh/pvp/utility-items/)。侏儒的[工程学专精](https://wuxianwow.com/race/7)对两个分支都有效，装置故障或反冲几率降低 **20%**。假如原本有 10% 的几率出岔子，换我用就是 8%。
+
+## 草药学，红蓝药各备 5 瓶要留多少草
+
+看 Hydra [在海加尔山采药打架](https://www.youtube.com/watch?v=RMQUdQMR7xo)，我也想把药钱顺路赚回来。缺补给时，我会去费伍德森林采梦叶草和黄金参，再到冬泉谷找冰盖草。想顺便打野外 PvP，就去海加尔山找梦魇草和恶魔贤者。[草药分布](https://www.wowhead.com/forever/guide/professions/herbalism/overview-leveling)
+
+| 补给 | 做 5 瓶留哪些材料 | 谁来做 |
 | --- | --- | --- |
-| 铁皮手雷（175）／瑟银手榴弹（260） | 通用工程 | 戒律牧被近战贴住，手雷争取最多 3 秒，往柱子后走一步再读治疗。控制受伤会断，目标身上挂着痛时尤其要小心。 |
-| 侏儒撒网器（210） | 侏儒工程，装备绑定 | 定住追兵，给牧师腾出读条的距离。装置也可能反过来网住自己。 |
-| 侏儒洗脑帽（215）／地精火箭头盔（235） | 各自分支制造，都是可交易的布甲头 | 洗脑帽尝试控制敌人。火箭头盔能冲过去控住一个人，也会短暂击倒自己。 |
-| 地精工兵炸药（205） | 地精工程，可按组买 | 几个敌人围着旗子时炸一圈。自己也吃伤害，残血时别把这一包算进保命手段。 |
-| 地精迫击炮（205） | 地精工程，装备绑定 | 守旗时用来打范围控制。弹药用完，得学地精工程才能重新装填。 |
-| 侏儒火箭靴（225）／地精火箭靴（无工程要求） | 侏儒靴找侏儒工程师，地精靴找会图纸的工程师。成品都能交易 | 用来赶增援或追人。地精靴有机会炸毁，买之前我会先看一眼补一双要多少钱。 |
+| [特效法力药水](https://wuxianwow.com/recipe/9961) | 梦叶草 ×10、冰盖草 ×5、水晶瓶 ×5 | 找炼金师代做，每瓶回 1350～2250 点法力。 |
+| [特效治疗药水](https://wuxianwow.com/recipe/54196) | 黄金参 ×5、舒心草 ×15、水晶瓶 ×5 | 用[辅助专业急救](https://wow.blizzard.cn/news/24315280/index.html)自己做，每瓶回 1312～2188 点生命。 |
 
-**野外我会多带一件超低温寒冰偏斜器。** 两个分支工程到 260 都能用，对冰法时提前开，能争取 5 秒冰霜法术反射。战场里要守阿拉希的旗，我反倒会优先留手雷打断开旗。散开打和挤在一个旗点打，值得占的饰品位也不同。[寒冰偏斜器与战场道具](https://wowhandbook.com/zh/pvp/utility-items/) · [铁皮手雷](https://wuxianwow.com/item/4390) · [工兵炸药的敌我伤害](https://wuxianwow.com/item/10646)
+[国服 12 月 18 日在线修正](https://wow.blizzard.cn/news/24315281/)把普通采集点的平均草药产量翻了一倍，稀有资源和特定任务、区域独有的特殊资源除外。采梦叶草、黄金参、冰盖草、梦魇草和恶魔贤者时，还有 **1% 到 3%** 的几率额外出一朵黑莲花。
 
-到了 **300**，两派都能做“无限”新增的**侏儒变鸡器**。图纸要贸易声望尊敬和 360 商人青睐，成品拾取绑定，得自己做。它有 5 分钟冷却，可能反噬。面板写的变形时间是 15 秒，我会看对方实际脱控的时机再接技能。要是打算换分支，我会等换完再买图纸。[图纸售价](https://wowhandbook.com/zh/professions/engineering/trainers/) · [变鸡器成品与材料](https://theforeverera.com/zh-cn/items/260824/)
-
-## 什么时候才值得从侏儒转地精
-
-平时排战场，我的牧师**做完小鸡和射线就留在侏儒分支**。只有经常要给迫击炮装填，或者想收齐**地精炸弹箱和地精龙枪**，我才会考虑转地精。炸弹箱能放出追敌的机械炸弹，龙枪能朝面前扇形区域喷火。两件饰品都是拾取绑定，拍卖行买不到。[地精拾绑与可交易物品](https://wowhandbook.com/zh/professions/engineering/specializations/) · [国服迫击炮重载修正](https://wow.blizzard.cn/news/24315281/)
-
-**截至 12 月 11 日，我没查到能核验的国服转分支实录。** 同版本外服有侏儒转地精成功的反馈，也有人重新练到 225、选了地精，结果还是侏儒。12 月 6 日还有人报告反向切换也拿回了原分支。要是牧师已经学了稀有图纸，我会等国服有同版本的成功记录再动。[侏儒转地精的玩家记录](https://www.reddit.com/r/wowforever/comments/1y08sgr/soothsaying_for_dummies/) · [反向切换的故障报告](https://us.forums.blizzard.com/en/wow/t/engineering-specialization-bug/2441618)
-
-我把“无限”专精指南里的换法记在下面。[工程专精切换步骤](https://www.zockify.com/forever/professions/engineering/specializations/)
-
-1. **先做完“工作成果”，把想留的拾绑成品放进包里。** 小鸡和射线各做一件，想收藏侏儒护目镜也在这时做。只签了保密协议就遗忘，可能卡在原任务。
-2. **遗忘的是整门工程学。** 技能点和学过的工程图纸会清空，已做的饰品留在角色身上。重新学工程练到 200，再去塔纳利斯热砂港北边的小屋（65.3，18.5），读桌上的《如何安抚僵尸》（Soothsaying for Dummies），看清选项写的是哪个分支。若读完仍显示侏儒，先停在这里，继续烧材料也不能证明切换成功。
-3. **确认专业显示地精工程，再去加基森找尼克斯·斯普克斯宾学配方。** 常规换法免交第二份入会材料。重练到 230，小鸡又能用，也可以做地精炸弹箱。到 240 可添地精龙枪。死亡射线成品本身没有专精门槛。两个分支的老传送器仍要求当前专精，留地精走永望镇，留侏儒走加基森，侏儒的世界放大器也要求保留侏儒专精。[成品与当前专精限制](https://www.wow-professions.com/forever/gnomish-vs-goblin-engineering)
-
-## 戒律牧的裁缝，先看身上缺哪一件
-
-**信念外衣**是我最想把裁缝留在牧师身上的理由。裁缝 295 学图样，成品拾取绑定，57 级可穿。14 耐力、16 精神、最多 73 点治疗，对刚满级还在换荣誉装的戒律牧很实在。不过一件要吃掉 8 块月布、2 个正义宝珠和 2 颗金珍珠。胸部快换军装时，我会把材料先留下。[信念外衣配方与属性](https://wuxianwow.com/recipe/10442) · [成品绑定条件](https://gearinsight.app/wow/forever/db/item/14154)
-
-脚部还空着，可以看“无限”新增的**镀金凉鞋**。裁缝 235，学图样后在营地纺车制作，成品同样拾绑。13 耐力、9 智力和 31 点治疗，适合站在后排加血。要去抢点就提前换火箭靴，两双占的是同一个位置。[镀金凉鞋](https://theforeverera.com/zh-cn/recipes/tailoring/gilded-sandals/)
-
-战场包里要放手雷和备用饰品，格子不够我就缝个**红色魔纹包**。国服调整后是 14 格，做一个要 5 个魔纹布卷。裁缝还能给工程备料，做侏儒火箭靴或地精火箭靴，都得先备一双**黑色魔纹之靴**。[国服背包改动](https://wow.blizzard.cn/news/24315281/) · [两种火箭靴的材料](https://theforeverera.com/zh-cn/guides/professions/engineering/)
+回城我会先看拍卖行。如果卖掉 10 株梦叶草和 5 株冰盖草，到手的钱够买 5 瓶大蓝，我就直接买成品，省下瓶子和代工费。多出来的钱，正好补下一场的手雷和工兵炸药。
