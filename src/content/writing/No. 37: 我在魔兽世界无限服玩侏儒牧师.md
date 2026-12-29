@@ -1,7 +1,7 @@
 ---
 title: "No. 37: 我在魔兽世界无限服玩侏儒牧师"
 slug: "我的魔兽世界无限服备忘"
-description: "侏儒牧师下本用神圣，打战场用戒律。记下两套天赋、满级 16 点传承加点和收益、双采 1 至 300 路线、矿锭表和两套 PvP 外观的 iMorph 代码。"
+description: "侏儒牧师下本用神圣，打战场用戒律。记下 Hydramist 的六套满级牧师天赋、16 点传承加点和收益、双采 1 至 300 路线、矿锭表和两套 PvP 外观的 iMorph 代码。"
 publishedAt: 2026-12-04
 updatedAt: 2026-12-29
 tags:
@@ -10,13 +10,33 @@ featured: false
 draft: false
 ---
 
-以前给巫妖王之怒留过一份插件和按键备份。这次回艾泽拉斯，我玩的是联盟侏儒牧师，下本切神圣，打战场切戒律。前面放了两套天赋和满级后共用的传承加点，练双采时翻中间的路线和矿锭表，想换身军装就翻到最后找 iMorph 代码。
+以前给巫妖王之怒留过一份插件和按键备份。这次回艾泽拉斯，我玩的是联盟侏儒牧师，下五人本用[神圣 PvE](#侏儒牧师--神圣-pve-20310)，打战场用[戒律 PvP](#侏儒牧师--戒律-pvp-31200)，切天赋时不用改[传承加点](#满级传承战场和五人本共用的-16-点)。练双采时翻中间的路线和矿锭表，想换身军装就翻到最后找 iMorph 代码。
 
 这篇备忘最初写于 2026 年 12 月 4 日，对应国服《魔兽世界》“无限”。国服 11 月 5 日上线，角色上限 60 级，首批团本 12 月 10 日开。 [国服上线公告](https://wow.blizzard.cn/news/24315820/) · [首批团本公告](https://wow.blizzard.cn/news/24303009/)
 
-## 牧师的两套天赋
+我把 [Hydramist 视频](https://www.youtube.com/watch?v=7yd9maFdd7k)里的六套满级天赋按讲解顺序放在下面。点数从左到右依次是**戒律、神圣、暗影**。每张图下都附了中文模拟器、Hydramist 的原版加点和对应的视频片段。
 
-牧师这两套我都照着 Hydramist 点，连下本的神牧也拿了灵魂守护。国服 12 月 17 日维护后，这一点天赋能让真言术：盾少耗 **60%** 的蓝，原来只省 15%。 [牧师职业改动](https://wow.blizzard.cn/news/24301514/) · [国服在线修正](https://wow.blizzard.cn/news/24315281/index.html)
+## 满级牧师的三套 PvE 天赋
+
+### 侏儒牧师 · 暗影 PvE 14/3/34
+
+下本打输出，我会盯着**暗影之波**。叠满 5 层，目标吃到我的暗影伤害就多 15%，队里另一个暗牧得自己叠。打同一个首领时，尽量别让这 5 层断掉。
+
+**黑暗启发**的收益倒是全小队都有。点满 5 点后，打一次心灵震爆，或者把精神鞭笞完整引导完，自己和小队成员的精神都会提高 15%，持续 10 秒。
+
+![侏儒牧师暗影 PvE，戒律 14 点，神圣 3 点，暗影 34 点](/images/writing/wow-forever-notes/shadow-pve.webp)
+
+[暗影 PvE 加点](https://theforeverera.com/zh-cn/talents/priest/#00530200103-3-50042201251312051) · [原版加点](https://talentsforever.com/priest/60/00530200103-3-50042201251312051-CDFKISjnomqrtusvwyz-12) · [视频 02:41](https://www.youtube.com/watch?v=7yd9maFdd7k&t=161s)
+
+### 侏儒牧师 · 戒律 PvE 31/20/0
+
+要是坦克一直扛着一群怪，我会先套盾，再接**苦修**。这套把神圣专精和灵感都点满了。直接治疗一旦爆击，灵感能让坦克的护甲提高 **25%**，持续 15 秒。戒律里的神圣庇护还会给他加一层盾，吸收量相当于这次治疗量的 15%。
+
+这套和下面的神牧都点了**灵魂守护**。国服 12 月 17 日维护后，这一点天赋能让真言术：盾少耗 60% 的蓝，原来只省 15%。[牧师职业改动](https://wow.blizzard.cn/news/24301514/) · [国服在线修正](https://wow.blizzard.cn/news/24315281/index.html)
+
+![侏儒牧师戒律 PvE，戒律 31 点，神圣 20 点，暗影 0 点](/images/writing/wow-forever-notes/discipline-pve.webp)
+
+[戒律 PvE 加点](https://theforeverera.com/zh-cn/talents/priest/#005005031330011531-035050030301-) · [原版加点](https://talentsforever.com/priest/60/005005031330011531-035050030301--CFH1JK1NKITU3WZU1dbH1OP4QPHRU-12) · [视频 03:22](https://www.youtube.com/watch?v=7yd9maFdd7k&t=202s)
 
 ### 侏儒牧师 · 神圣 PvE 20/31/0
 
@@ -24,17 +44,44 @@ draft: false
 
 ![侏儒牧师神圣 PvE，戒律 20 点，神圣 31 点，暗影 0 点](/images/writing/wow-forever-notes/holy-pve.webp)
 
-[打开神圣 PvE 加点](https://theforeverera.com/zh-cn/talents/priest/#00500502133001-03405103030121431-) · [Hydramist 讲解（4 分 11 秒）](https://www.youtube.com/watch?v=7yd9maFdd7k&t=251s)
+[神圣 PvE 加点](https://theforeverera.com/zh-cn/talents/priest/#00500502133001-03405103030121431-) · [原版加点](https://talentsforever.com/priest/60/00500502133001-03405103030121431--CFH1JK1NKITU3WZXdbUgefhiH-12) · [视频 04:11](https://www.youtube.com/watch?v=7yd9maFdd7k&t=251s)
+
+## 满级牧师的三套 PvP 天赋
+
+从副本切到战场，戒律还是 31/20/0，神圣也还是 20/31/0。只看总数很容易点错。两套治疗都要换这 8 点。
+
+- **心灵之力的 5 点**分给无声消退 3 点、神圣精准 1 点、殉难 1 点。无声消退点满，被晕、被恐惧或被沉默的时间就短了 15%。
+- **灵感的 3 点**挪给暮光专注。挨打时有 70% 的几率不损失施法时间。
+
+### 侏儒牧师 · 暗影 PvP 17/3/31
+
+近战贴脸时，我用**心灵尖啸**拉开距离，把沉默留给对面读条的治疗。强化心灵尖啸点满 2 点，冷却时间就短了 4 秒。再点满昏阙，暗影伤害法术有 10% 的几率把人晕住 3 秒。
+
+这套在戒律里花了 17 点，没点冥想，拿了强化真言术：盾和灵魂守护。和副本里的暗牧比，给自己套盾更省蓝，盾也能多吸收 20% 的伤害。
+
+![侏儒牧师暗影 PvP，戒律 17 点，神圣 3 点，暗影 31 点](/images/writing/wow-forever-notes/shadow-pvp.webp)
+
+[暗影 PvP 加点](https://theforeverera.com/zh-cn/talents/priest/#00531012130001-3-35002221211312051) · [原版加点](https://talentsforever.com/priest/60/00531012130001-3-35002221211312051-konj1qjprtuvwSCDEGHIJsyzN-12) · [视频 04:40](https://www.youtube.com/watch?v=7yd9maFdd7k&t=280s)
 
 ### 侏儒牧师 · 戒律 PvP 31/20/0
 
 打战场我点出**能量灌注**，开给队友时自己也能吃到加成。队友被集火，先套盾再接苦修。点满新生希望，苦修每跳都能缩短虚弱灵魂的持续时间，下一面盾就能早点补上。
 
-神圣系点满暮光专注，挨打时读条不容易被拖长。戒律第二层给神圣精准留 **1 点**，提高进攻驱散和侏儒种族技能迷惑闪光的命中率。
+和戒律 PvE 相比，神圣专精还少了 1 点，腾出来点了**神圣新星**。守旗时怀疑身边有人潜行，我会用 1 级神圣新星扫一下。神圣精准那 1 点则用来提高进攻驱散和侏儒种族技能迷惑闪光的命中率。
 
 ![侏儒牧师戒律 PvP，戒律 31 点，神圣 20 点，暗影 0 点](/images/writing/wow-forever-notes/discipline-pvp.webp)
 
-[打开戒律 PvP 加点](https://theforeverera.com/zh-cn/talents/priest/#005310131330011531-334051000301-) · [Hydramist 讲解（7 分 54 秒）](https://www.youtube.com/watch?v=7yd9maFdd7k&t=474s)
+[戒律 PvP 加点](https://theforeverera.com/zh-cn/talents/priest/#005310131330011531-334051000301-) · [原版加点](https://talentsforever.com/priest/60/005310131330011531-334051000301--CDEGHIJKOSTWUdbXNPQR-12?b=71346h&d=261220) · [视频 07:54](https://www.youtube.com/watch?v=7yd9maFdd7k&t=474s)
+
+### 侏儒牧师 · 神圣 PvP 20/31/0
+
+旗点混战，队友挤在一起轮流掉血，**愈合祷言**就有用武之地了。我会先挂给冲在最前面的人，等他挨打，祷言就能跳给 20 码内的队友，一共能治 5 次。
+
+跟戒律打战场相比，这套没有苦修和能量灌注，换来了**救赎之魂**。被集火倒下后还有 15 秒能免费刷血，但人已经动不了。守旗时我会站在能看见队友的位置，免得倒在墙后，变成天使也加不到人。
+
+![侏儒牧师神圣 PvP，戒律 20 点，神圣 31 点，暗影 0 点](/images/writing/wow-forever-notes/holy-pvp.webp)
+
+[神圣 PvP 加点](https://theforeverera.com/zh-cn/talents/priest/#00531012133001-33405100030121431-) · [原版加点](https://talentsforever.com/priest/60/00531012133001-33405100030121431--CDEGHIJKSTWUdbXefg2hNgi-12) · [视频 08:49](https://www.youtube.com/watch?v=7yd9maFdd7k&t=529s)
 
 ## 满级传承，战场和五人本共用的 16 点
 
